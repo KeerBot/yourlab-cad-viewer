@@ -1,0 +1,9 @@
+{
+  "name": "yourlab-cad-viewer",
+  "version": "1.0.0",
+  "description": "YourLab Robotics CAD Viewer: opens STEP, IGES, BREP, STL, OBJ, glTF, PLY and 3MF files in an interactive 3D viewer beside the chat",
+  "author": { "name": "YourLab Robotics", "url": "https://www.yourlab-robotics.com" },
+  "homepage": "https://www.yourlab-robotics.com",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "yourlab-robotics",
+  "description": "Claude tools from YourLab Robotics",
+  "owner": { "name": "YourLab Robotics", "url": "https://www.yourlab-robotics.com" },
+  "plugins": [{ "name": "yourlab-cad-viewer", "source": "./" }]
+}
