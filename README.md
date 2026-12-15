@@ -4,6 +4,8 @@ By [YourLab Robotics](https://www.yourlab-robotics.com) — lab automation, retr
 
 A Claude Code plugin that shows 3D CAD files in an interactive viewer right beside the chat. When Claude reads, writes or sends you a CAD file, it opens on its own in the side Browser pane of the Claude desktop app. Everything runs on your own computer: files are never uploaded.
 
+Using the ChatGPT desktop app instead? The ChatGPT version is at [KeerBot/yourlab-cad-viewer-chatgpt](https://github.com/KeerBot/yourlab-cad-viewer-chatgpt).
+
 **Formats:** STEP (.step, .stp), IGES (.iges, .igs), BREP, STL, OBJ, glTF/GLB, PLY, 3MF.
 Native SolidWorks, Inventor, Fusion, Creo and CATIA files are not supported: export them to STEP first.
 
